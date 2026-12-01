@@ -1,0 +1,6 @@
+{
+  "name": "Tilt Quest",
+  "description": "An offline cyber-neon tilt maze game with 8 progressive levels, moving obstacles, one-way gates, and deterministic 2D physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

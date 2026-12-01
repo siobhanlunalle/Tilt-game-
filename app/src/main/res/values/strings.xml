@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Tilt Quest</string>
+    <string name="home_play">PLAY</string>
+    <string name="home_levels">LEVELS</string>
+    <string name="home_settings">SETTINGS</string>
+    <string name="level_select_title">SELECT SECTOR</string>
+    <string name="settings_title">SYSTEM CONFIG</string>
+    <string name="pause_title">PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart_level">RESTART LEVEL</string>
+    <string name="quit_to_levels">LEVEL SELECT</string>
+    <string name="next_level">NEXT LEVEL</string>
+    <string name="replay_level">REPLAY</string>
+    <string name="retry_level">RETRY LEVEL</string>
+    <string name="quest_complete">QUEST COMPLETE!</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_restart">Restart level</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_heart_active">Active life heart</string>
+    <string name="cd_heart_lost">Lost life heart</string>
+    <string name="cd_star_earned">Earned star</string>
+    <string name="cd_star_unearned">Unearned star</string>
+    <string name="cd_locked_level">Locked level</string>
+</resources>
